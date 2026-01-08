@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Marianne Reynolds</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <div class="logo">Marianne Reynolds</div>
+    <nav>
+        <ul class="main-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="contact-hero">
+    <h1>Get in Touch With Me</h1>
+    <p>Have questions or want to book a service? Fill out the form below and I’ll get back to you promptly.</p>
+</section>
+
+<!-- Contact Form Section -->
+<section class="contact-form-section">
+    <form action="https://formspree.io/f/mvzgezlb" method="POST" class="contact-form">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<!-- CTA Section -->
+<section class="cta-section">
+    <h2>Need Guidance on Your Book Strategy?</h2>
+    <p>Reach out and let’s craft a plan that grows your reader base and book visibility.</p>
+    <a href="#" class="cta-button" id="open-popup-cta">Contact Me</a>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-menu">
+        <a href="privacy.html">Privacy Policy</a> | 
+        <a href="terms.html">Terms</a> | 
+        <a href="contact.html">Contact</a>
+    </div>
+    <p>© 2026 Marianne Reynolds</p>
+</footer>
+
+<!-- Email Popup Form -->
+<div id="email-popup" class="popup">
+    <div class="popup-content">
+        <span class="close-btn">&times;</span>
+        <h2>Send Me a Message</h2>
+        <p>Use this form to reach me directly — I’ll respond as soon as possible.</p>
+        <form action="https://formspree.io/f/mvzgezlb" method="POST">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
